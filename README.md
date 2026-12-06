@@ -7,7 +7,7 @@ Nothing much, just python3.X installed and root access on Linux.
 Windows won't work due to the limitation of the RAW socket.
 
 # Usage
-To run the script you will run the bellow command:
+To run the script you will execute the bellow command:
 ```
 sudo python3 scanner.py
 ```
